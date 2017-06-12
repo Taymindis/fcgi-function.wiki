@@ -7,10 +7,10 @@
 ##### It is implemented under atomic design
 
 ###API:- 
-int csif_LF_init(csif_LFHashTable *lf_hashtable, size_t max_size);
-int csif_LF_put(csif_LFHashTable *lf_hashtable, LFKey key, void *value);
-void *csif_LF_pop(csif_LFHashTable *lf_hashtable, LFKey key);
-void *csif_LF_get(csif_LFHashTable *lf_hashtable, LFKey key);
-void csif_LF_destroy(csif_LFHashTable *lf_hashtable);
+#####int csif_LF_init(csif_LFHashTable *lf_hashtable, size_t max_size);
+#####int csif_LF_put(csif_LFHashTable *lf_hashtable, LFKey key, void *value);
+#####void *csif_LF_pop(csif_LFHashTable *lf_hashtable, LFKey key);
+#####void *csif_LF_get(csif_LFHashTable *lf_hashtable, LFKey key);
+#####void csif_LF_destroy(csif_LFHashTable *lf_hashtable);
 
 ###Sample Usage:-
