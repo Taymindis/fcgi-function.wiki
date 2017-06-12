@@ -18,5 +18,15 @@ void csif_LF_destroy(csif_LFHashTable *lf_hashtable);
 ### Sample Usage:-
 
 ```c
- csif_LF_init(&thread_table, workers + 10);
+int workers = 100;
+static csif_LFHashTable lf_hash_tbl;
+
+csif_LF_init(&lf_hash_tbl, workers);
+struct Tasks *t = malloc(sizeof struct Tasks);
+csif_LF_put(&lf_hash_tbl, 123, t);
+
+
+struct Tasks *f = csif_LF_pop(&lf_hash_tbl, 123);
+
+
 ```
