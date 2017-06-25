@@ -3,11 +3,9 @@
 Sample: 
 
 ```c
-int getProfile(FCGX_Request *request, csif_t * csif) {
-        int* newId = (int*)csif_alloc(csif, sizeof(int));
+int getProfile(FCGX_Request *request, csif_t * session) {
+        int* newId = (int*)csif_alloc(session, sizeof(int));
 	flog_info("%s\n", "you reach here with get Request");
-
-	csif_t *session = csif_get_t();  // You can get back the session anytime by calling csif_get_t();
 
 	if (session->query_str) {
 	    char *userID = (char*) csif_getParam("userId", session->query_str);
