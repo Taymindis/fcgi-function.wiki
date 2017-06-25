@@ -10,7 +10,7 @@ int getProfile(FCGX_Request *request, csif_t * session) {
 	if (session->query_str) {
 	    char *userID = (char*) csif_getParam("userId", session->query_str);
 	    if (userID)
-		write_out("output= %s\n", userID); // the param @userId
+		write_out("This user %s has new id= %d\n", userID, *newId); // the param @userId
 	}
 
 	return 1; // return 1 to make finished request.
