@@ -2,7 +2,7 @@
 
 Sample: 
 
-```
+```c
 int getProfile(FCGX_Request *request, csif_t * csif) {
         int* newId = (int*)csif_alloc(csif, sizeof(int));
 	flog_info("%s\n", "you reach here with get Request");
@@ -17,4 +17,4 @@ int getProfile(FCGX_Request *request, csif_t * csif) {
 
 	return 1; // return 1 to make finished request.
 }
-```
+```c
