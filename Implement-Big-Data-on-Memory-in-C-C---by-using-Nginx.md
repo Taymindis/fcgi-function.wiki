@@ -1,3 +1,3 @@
-# In order to have load balance with multiple instance, you need to have synchronize Big Data Collection. LockFree HashTable is implement by Atomic design with lockFree feature, Here is the instruction how to use lockfree hashtable to host a fcgi-function to share multiple instance.
+### In order to have load balance with multiple instance, you need to have synchronize Big Data Collection. LockFree HashTable is implement by Atomic design with lockFree feature, Here is the instruction how to use lockfree hashtable to host a fcgi-function to share multiple instance.
 
 To be continue ...
