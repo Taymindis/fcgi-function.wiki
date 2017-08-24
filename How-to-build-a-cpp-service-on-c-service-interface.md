@@ -16,7 +16,7 @@ _**Noted: please include <stdio.h> in fcgio.cpp if you having EOF not defined is
 ### Step 3.
 Follow the https://github.com/Taymindis/c-service-interface#step-of-installation . 
 
-### Step 5. 
+### Step 4. 
 Done and enjoy your Service
 
 
