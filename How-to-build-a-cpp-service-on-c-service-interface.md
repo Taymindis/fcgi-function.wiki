@@ -12,15 +12,8 @@ sudo make install
 _**Noted: please include <stdio.h> in fcgio.cpp if you having EOF not defined issue**_
 
 
-### Step 3. Install Cjson
-clone the https://github.com/DaveGamble/cJSON and do
-mkdir build
-cmake ..
-make
-sudo make install
 
-
-### Step 4.
+### Step 3.
 Follow the https://github.com/Taymindis/c-service-interface#step-of-installation . 
 
 ### Step 5. 
