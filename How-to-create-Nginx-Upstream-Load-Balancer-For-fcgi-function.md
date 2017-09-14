@@ -2,7 +2,7 @@
 ### All you need to do is create a upstream in http block.
 
 
-`
+```
 
 http {
 ...
@@ -30,11 +30,6 @@ location /searchMyStuff{
 
 
 }
-`
-
-
-
-
-
+```
 
 Ref: http://nginx.org/en/docs/http/ngx_http_upstream_module.html
