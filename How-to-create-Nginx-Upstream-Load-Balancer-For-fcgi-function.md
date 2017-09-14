@@ -23,7 +23,7 @@ location /searchMyStuff{
     return 405;
   }
   include /etc/nginx/fastcgi_params;
-  fastcgi_param FN_HANDLER searchByAddressRef;
+  fastcgi_param FN_HANDLER search_my_stuff;
   fastcgi_pass fastcgi_backend;
       #  fastcgi_keep_conn on;
 }
