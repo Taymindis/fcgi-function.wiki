@@ -1,6 +1,6 @@
 ### Assumed that you have created 3 instance which bind to port 2005,2006, and 2007,
 ### All you need to do is create a upstream in http block.
-
+``
 http {
 ...
 ..
@@ -27,7 +27,7 @@ location /searchMyStuff{
 
 
 }
-
+``
 
 
 
