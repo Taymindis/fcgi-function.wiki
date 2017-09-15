@@ -1,1 +1,1 @@
-Welcome to the c-service-interface wiki!
+Welcome to the FCGI-Function wiki!
