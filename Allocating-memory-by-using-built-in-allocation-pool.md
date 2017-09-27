@@ -1,4 +1,4 @@
-### nginx-c-handler has built in allocation memory management, it will be auto **free** for every session request.
+### ngx-c-handler has built in allocation memory management, it will be auto **free** for every session request.
 
 Sample: 
 
