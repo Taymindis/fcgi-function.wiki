@@ -1,1 +1,1 @@
-Welcome to the FCGI-Function wiki!
+Welcome to the nginx-c-handler wiki!
