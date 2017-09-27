@@ -1,4 +1,4 @@
-### fcgi function engine has built in allocation memory management, it will be auto **free** for every session request.
+### nginx-c-handler has built in allocation memory management, it will be auto **free** for every session request.
 
 Sample: 
 
