@@ -4,7 +4,7 @@ Sample:
 
 ```c
 int getProfile(FCGX_Request *request, ffunc_session_t * session) {
-        int* newId = (char*)ffunc_alloc(session, sizeof(int));
+        int* newId = (int*)ffunc_alloc(session, sizeof(int));
 	flog_info("%s\n", "you reach here with get Request");
 
 	if (session->query_str) {
