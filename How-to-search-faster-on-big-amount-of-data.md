@@ -1,0 +1,1 @@
+You may refer this blog for more details [How to search faster on big amount of data](https://minikawoon.quora.com/How-to-search-data-faster-on-big-amount-of-data-in-C-C++)
