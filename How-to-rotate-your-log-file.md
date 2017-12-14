@@ -3,7 +3,7 @@
 ```sudo vim /etc/logrotate.d/ffunc```
 
 ```
-/etc/nginx/logs/*.log {
+/etc/nginx/logs/*log {
     rotate 7
     size 5k
     dateext
@@ -16,3 +16,5 @@
     endscript
 }
 ```
+
+```sudo logrotate /etc/logrotate.d/ffun```
