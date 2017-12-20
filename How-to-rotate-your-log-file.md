@@ -18,3 +18,6 @@
 ```
 
 ```sudo logrotate /etc/logrotate.d/ffun```
+
+
+[Reference](https://support.rackspace.com/how-to/understanding-logrotate-utility/)
