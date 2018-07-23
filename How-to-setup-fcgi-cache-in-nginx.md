@@ -11,6 +11,7 @@ http {
   fastcgi_ignore_headers Cache-Control Expires Set-Cookie;
   ...
   #[[ Fcgi function Apps ]]  
+location /my_service_path/getQuotation {
          add_header Allow "GET, POST, HEAD" always;
           if ( $request_method !~ ^(GET)$ ) {
              return 405;
@@ -21,9 +22,9 @@ http {
             # fastcgi_no_cache $fastcgi_skipcache;
          
             include /etc/nginx/fastcgi_params;
-            fastcgi_param FN_HANDLER getRoute;
+            fastcgi_param FN_HANDLER getQuotation;
             fastcgi_pass 127.0.0.1:2005;
-
+}
 ...
 ```
 
