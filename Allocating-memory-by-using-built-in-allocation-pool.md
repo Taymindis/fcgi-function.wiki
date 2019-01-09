@@ -3,18 +3,16 @@
 Sample: 
 
 ```c
-int getProfile(FCGX_Request *request, ffunc_session_t * session) {
+void getProfile(ffunc_session_t * session) {
         int* newId = (int*)ffunc_alloc(session, sizeof(int));
 	flog_info("%s\n", "you reach here with get Request");
 
 	if (session->query_str) {
-	    char *userID = (char*) ffunc_getParam("userId", session->query_str);
+	    char *userID = (char*) ffunc_get_query_param(session, "userId",  sizeof("userId") - 1);
 	    if (userID) {
                 *newId = atoi(userID);
 		write_out("This user %s has new id= %d\n", userID, *newId); // the param @userId
             }
 	}
-
-	return 1; // return 1 to make finished request.
 }
 ```
